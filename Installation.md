@@ -10,9 +10,7 @@
 ![image](https://user-images.githubusercontent.com/73399986/201481356-8b1b8c31-dbc3-4508-8579-e174bfca0dcf.png)
 
 
-3. Ouvrez l'archive et glisser tout dans un dossier que vous auriez créer sur le bureau (ou dans les documents)
-
-![image](https://user-images.githubusercontent.com/73399986/201480988-0f1555e9-5c36-4112-89a5-b1681a6719b1.png)
+3. Ouvrez l'archive et glisser tout sur le bureau ⚠️ 
 
 
 4. Ouvrer le dossier ou vous avez glisser les fichiers

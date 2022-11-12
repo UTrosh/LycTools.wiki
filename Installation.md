@@ -11,6 +11,7 @@
 
 
 3. Ouvrez l'archive et glisser tout sur le bureau ⚠️ 
+
 ![image](https://user-images.githubusercontent.com/73399986/201488291-11e5d680-fed7-489b-a482-7602c37fa1af.png)
 
 

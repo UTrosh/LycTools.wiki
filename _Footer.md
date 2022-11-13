@@ -1,0 +1,2 @@
+⚠️ Avis de déprécation : Je n'ai plus le temps de trouver une solution plus fiable pour faire marcher ce logiciel, actuellement le projet est en pause, la version 4.0.0 devrait marcher et je continuerais à mettre a jour les logiciels, voici un lien vers le discord : 
+https://discord.gg/ZVjut3kq

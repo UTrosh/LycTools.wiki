@@ -2,22 +2,22 @@
 
 1. Aller sur ce lien [https://github.com/UTrosh/LycTools/releases/latest](https://github.com/UTrosh/LycTools/releases/latest) et cliquer sur assets
 
-![image](https://user-images.githubusercontent.com/73399986/201481332-729c5c16-b1c2-4915-96c6-977081da214a.png)
+![image](https://user-images.githubusercontent.com/73399986/201528963-9b5fb1b2-fb3a-412c-8054-607348fa9e84.png)
 
 
-2. Ensuite télécharger l'archive en .zip (il se peut que le nom ne sois pas le même)
+2. Ensuite télécharger l'archive nommé release.zip et non pas donttouch.zip (ce n'est pas nécessaire)
 
-![image](https://user-images.githubusercontent.com/73399986/201481356-8b1b8c31-dbc3-4508-8579-e174bfca0dcf.png)
-
-
-3. Ouvrez l'archive et glisser tout sur le bureau ⚠️ 
-
-![image](https://user-images.githubusercontent.com/73399986/201488291-11e5d680-fed7-489b-a482-7602c37fa1af.png)
+![image](https://user-images.githubusercontent.com/73399986/201528995-82baac87-990d-4775-8fb1-051dfa2464c4.png)
 
 
-4. double-cliquer sur demarrer.bat
+3. Ouvrez l'archive et glisser tout sur un dossier que vous auriez créer
 
-![image](https://user-images.githubusercontent.com/73399986/201481075-5c4f25ed-f71a-4a58-acb5-bb0a8182101e.png)
+![image](https://user-images.githubusercontent.com/73399986/201529050-1f86f121-098b-4d8a-9c27-a25d21e49f8c.png)
+
+
+4. allez dans ce dossier, et n'hésiter pas a lire le "lisezmoi.txt", ensuite double cliquer sur demarrer.bat (⚠️ Si jamais vous aviez installer une version inférieur a la 5.0.0 avant, merci de cliquer sur installation.bat ⚠️)
+
+![image](https://user-images.githubusercontent.com/73399986/201529147-1e79e69b-f996-4840-8a91-44bb0fec0720.png)
 
 
 5. Attendez au moins 5minutes le temps que tout s'installe
@@ -35,4 +35,4 @@
 
 8. Si vous avez des suggestions de jeux, n'hésitez pas a ouvrir un issue
 
-9. Les données sont situé a C:\Users\Public\lyctools\src
+9. Pour ouvrir le dossier du logiciel, cliquer sur config.bat

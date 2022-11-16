@@ -15,14 +15,14 @@ Pour ma part, j'utilise visual studio code pour développer, enfin bref modifier
 ![image](https://user-images.githubusercontent.com/73399986/202240519-207d6a5c-c095-4720-9d2d-1d550de6fa86.png)
 
 Nous allons inséré le code d'exemple : 
-``` 
+`
 module.exports = {
     name: "nomdelacommande",
     run: async() => {
         console.log('Mon superbe addons')
     }
 }
-```js
+`js
 
 ![image](https://user-images.githubusercontent.com/73399986/202240962-671fa6e3-71bb-41f1-9a11-7637130106c0.png)
 
